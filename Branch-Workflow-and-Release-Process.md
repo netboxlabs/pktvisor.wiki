@@ -9,5 +9,5 @@ pktvisor uses a modified Gitflow workflow.
 1. Pushes to `release` branch will build and push packages (containers + AppImage) with the `-rc` suffix on the version, and `latest-rc` tag on docker.
 1. Once `release` is fully prepared and tested, a PR is created against `master`, and the release is merged.
 1. Once `release` is merged, the `release` branch is deleted.
-1. Once in `master`, the version should be updated to remove any version suffix, and the Build workflow is run manually to create the official artifacts with the final version number. The workflow will official push `latest` tags to docker hub.
+1. Once in `master`, the version should be updated to remove any version suffix, and the Build workflow is run manually to create the official artifacts with the final version number. The workflow will also officially push `latest` tags to docker hub.
 1. Once official artifact(s) are created (esp. AppImage), a new Github Release is created with these artifacts, the change log is written, and the Release is published.
