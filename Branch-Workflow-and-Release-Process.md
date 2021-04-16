@@ -1,5 +1,6 @@
 pktvisor uses a modified Gitflow workflow.
 
+1. The source of truth for the version is the root CMakeLists.txt
 1. There are three special branches: `master`, `develop`, and `release`. Note that `release` only exist during release candidate cycle.
 1. For in-repo development (not forks), development happens in ephemeral `feature/*` branches, for example `feature/FEATURE-NAME` or `feature/ISSUE-ID`, which should be branched from `develop`
 1. For extra-repo development (forks), development can happen directly in `develop` branch of the fork
