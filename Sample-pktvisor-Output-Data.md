@@ -1,5 +1,5 @@
 # Sample pktvisor Output Data
-This page contains samples of data as it comes out of the pktvisor agent.
+This page contains samples of data as it comes out of the pktvisor agent. You can find OpenAPI documentation [here](https://app.swaggerhub.com/apis/ns1labs/pktvisor/3.0.0-oas3).
 
 ## JSON (pktvisor version 3.2.1)
 `http://localhost:10853/api/v1/metrics/bucket/1`
