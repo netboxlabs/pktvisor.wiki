@@ -1,4 +1,4 @@
-# Sample pktvisor Output Data
+
 This page contains samples of data as it comes out of the pktvisor agent. You can find OpenAPI documentation [here](http://pktvisor.com/docs/api).
 
 ## JSON (pktvisor version 3.2.1)
