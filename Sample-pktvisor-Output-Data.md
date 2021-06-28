@@ -1,6 +1,11 @@
 
 This page contains samples of data as it comes out of the pktvisor agent. You can find OpenAPI documentation [here](http://pktvisor.com/docs/api). There is also a list of [Current Metrics](Current-Metrics).
 
+## 1 Hour (60 1 Minute) JSON (pktvisor version 3.2.1)
+
+https://github.com/ns1labs/pktvisor-website/raw/main/samples/pktvisor-data-sample-3.2.1.tar.gz
+
+
 ## 1 Minute JSON (pktvisor version 3.2.1)
 `http://localhost:10853/api/v1/metrics/bucket/1`
 ```json
