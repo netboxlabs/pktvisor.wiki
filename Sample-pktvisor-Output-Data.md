@@ -338,6 +338,7 @@ This page contains samples of data as it comes out of the pktvisor agent. You ca
 ```
 
 ## 1 Minute Prometheus (pktvisor version 3.2.1)
+`http://localhost:10853/metrics`
 ```
 # HELP dns_rates_total Rate of all DNS wire packets (combined ingress and egress) per second
 # TYPE dns_rates_total summary
