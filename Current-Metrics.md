@@ -3,6 +3,7 @@ Last updated: 6/1/2021
 ## DHCP (3.3.0+)
 * Successful lease rate
 * DORA packet counts
+* Top DHCP server IPs answering discovers
 
 ## Network (L2-L3)
 
