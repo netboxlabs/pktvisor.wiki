@@ -1,5 +1,9 @@
 Last updated: 6/1/2021
 
+## DHCP (3.3.0+)
+* Successful lease rate
+* DORA packet counts
+
 ## Network (L2-L3)
 
 ### Counters
@@ -27,6 +31,7 @@ Last updated: 6/1/2021
 * Top ASNs by IP
 * Top IPv4 IP addresses
 * Top IPv6 IP addresses
+* (3.3.0+) Top MAC addresses
 
 ## DNS
 
