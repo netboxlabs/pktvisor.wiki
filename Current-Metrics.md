@@ -5,7 +5,7 @@ Last updated: 6/1/2021
 * DORA packet counts
 * Top DHCP server IPs answering discovers
 
-## Network (L2-L3)
+## L2/L3 Network
 
 ### Counters
 * Count of UDP packets
