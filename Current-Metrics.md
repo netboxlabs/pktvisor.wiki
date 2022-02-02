@@ -50,6 +50,8 @@ Last updated: 11/21/2021
 * Total DNS wire packets flagged as reply with return code NOERROR (ingress and egress)
 * Total DNS wire packets
 * Total DNS wire packets that were sampled for deep inspection
+* (4.0.0+) Total DNS wire packets received over DNS over TLS
+* (4.0.0+) Total DNS wire packets received over DNS over HTTPS
 
 ### Cardinality
 * Cardinality of unique QNAMES, both ingress and egress
