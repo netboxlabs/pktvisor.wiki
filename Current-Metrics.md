@@ -1,4 +1,4 @@
-Last updated: 11/21/2021
+Last updated: 2/2/2022
 
 ## DHCP (3.3.0+)
 * Successful lease rate
